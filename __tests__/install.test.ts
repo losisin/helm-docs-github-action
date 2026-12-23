@@ -24,7 +24,7 @@ const { getHelmDocs, installHelmDocs, findHelmDocs } =
   await import('../src/install.js')
 
 const helmDocsName = 'helm-docs'
-const version = 'v1.14.2'
+const version = 'v1.16.1'
 
 describe('getHelmDocs tests', () => {
   beforeEach(() => {

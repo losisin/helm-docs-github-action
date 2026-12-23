@@ -4,7 +4,7 @@ import * as core from '@actions/core'
 import * as exec from '@actions/exec'
 import { simpleGit } from 'simple-git'
 
-const DefaultVersion = 'v1.14.2'
+const DefaultVersion = 'v1.16.1'
 
 /**
  * The main function for the action.

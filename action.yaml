@@ -62,7 +62,7 @@ inputs:
   version:
     description: The version of helm-docs to install and use
     required: false
-    default: 'v1.14.2'
+    default: 'v1.16.1'
 outputs:
   helm-docs-path:
     description: 'Path to the cached helm-docs binary'
