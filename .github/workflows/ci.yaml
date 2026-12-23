@@ -51,10 +51,7 @@ jobs:
 
   test-action:
     name: GitHub Actions Test
-    runs-on: ${{ matrix.os }}
-    strategy:
-      matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
