@@ -41472,7 +41472,7 @@ init_git_response_error();
 // src/esm.mjs
 var simpleGit = gitInstanceFactory;
 
-const DefaultVersion = 'v1.14.2';
+const DefaultVersion = 'v1.16.1';
 /**
  * The main function for the action.
  * @returns {Promise<void>} Resolves when the action is complete.

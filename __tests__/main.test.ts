@@ -212,7 +212,7 @@ describe('run function', () => {
 
     await run()
 
-    expect(installMod.installHelmDocs).toHaveBeenCalledWith('v1.14.2')
+    expect(installMod.installHelmDocs).toHaveBeenCalledWith('v1.16.1')
     expect(core.getInput).toHaveBeenCalledWith('values-file')
     expect(core.getInput).toHaveBeenCalledWith('chart-search-root')
     expect(core.getInput).toHaveBeenCalledWith('output-file')
